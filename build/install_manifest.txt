@@ -1,0 +1,2 @@
+/usr/lib/fcitx5/libvoice-asr.so
+/usr/share/fcitx5/addon/voice-asr.conf

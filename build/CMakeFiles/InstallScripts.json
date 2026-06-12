@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/eds/Projects/fcitx-voice/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

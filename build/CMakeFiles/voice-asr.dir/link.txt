@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -shared -Wl,--dependency-file=CMakeFiles/voice-asr.dir/link.d  -o libvoice-asr.so "CMakeFiles/voice-asr.dir/src/voice-asr.cpp.o"  /usr/lib/libFcitx5Core.so /usr/lib/libFcitx5Config.so /usr/lib/libFcitx5Utils.so /usr/lib/libcurl.so /usr/lib/libjsoncpp.so

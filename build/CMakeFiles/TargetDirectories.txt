@@ -1,0 +1,7 @@
+/home/eds/Projects/fcitx-voice/build/CMakeFiles/voice-asr.dir
+/home/eds/Projects/fcitx-voice/build/CMakeFiles/edit_cache.dir
+/home/eds/Projects/fcitx-voice/build/CMakeFiles/rebuild_cache.dir
+/home/eds/Projects/fcitx-voice/build/CMakeFiles/list_install_components.dir
+/home/eds/Projects/fcitx-voice/build/CMakeFiles/install.dir
+/home/eds/Projects/fcitx-voice/build/CMakeFiles/install/local.dir
+/home/eds/Projects/fcitx-voice/build/CMakeFiles/install/strip.dir
